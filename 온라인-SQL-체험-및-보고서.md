@@ -10,6 +10,7 @@
 # 2. 실행결과
 
 ## A-1 구조확인
+
 ![alt](https://cdn.discordapp.com/attachments/596945157404885002/1446760173619249276/image.png?ex=693527e8&is=6933d668&hm=284ab7f06d495ed7529ecd9636d7ba4ee355949d317f026659ff1e79fa8313d1&)
 
 ## A-2 전체 조회
